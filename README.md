@@ -66,8 +66,6 @@ Cognify is an AI-powered, adaptive cognitive learning and behavioral data-collec
 │   ├── package.json
 │   └── vite.config.ts
 ├── ml/                             # Synthetic data generation, preprocessing & model training
-└── PROJECT_REPORT.md               # Detailed technical analysis report
-```
 
 ---
 
@@ -120,12 +118,5 @@ The app will be available at `http://localhost:5173` (or the port shown by Vite)
 
 This project was developed as a **University Capstone Project** at **North South University (ECE Department)** under the supervision of **Dr. Shahnewaz Siddique**.
 
-- **Member 1** — *Role / GitHub*
-- **Member 2** — *Role / GitHub*
-- **Member 3** — *Role / GitHub*
 
 ---
-
-## License
-
-*Add your chosen license here (e.g., MIT).*
